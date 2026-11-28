@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Dwarakamai Cloud Kitchen</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f6f6f6;
+}
+
+header{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+margin:0;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#1b5e20;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+ul{
+padding-left:20px;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:12px;
+margin-top:8px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#1b5e20;
+color:white;
+padding:14px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#0e3b11;
+}
+
+.total{
+font-size:24px;
+font-weight:bold;
+color:#d32f2f;
+margin-bottom:20px;
+}
+
+.upi-box{
+background:#f2fff2;
+padding:15px;
+border-radius:10px;
+border:1px solid green;
+}
+
+.social{
+text-align:center;
+margin-top:20px;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+padding:10px 15px;
+text-decoration:none;
+background:#e91e63;
+color:white;
+border-radius:5px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:16px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🙏 Om Sai Ram 🙏</h1>
+<h1>Sai Dwarakamai Cloud Kitchen</h1>
+<p>Homemade Veg & Non-Veg Food | Freshly Cooked | With Love</p>
+</header>
+
+<div class="container">
+
+<div class="menu-grid">
+
+<div class="card">
+<h2>Veg Menu</h2>
+<ul>
+<li>Lemon Rice - ₹50</li>
+<li>Puliyogare - ₹60</li>
+<li>Rice Bath - ₹60</li>
+<li>Vangi Bath - ₹60</li>
+<li>Veg Fried Rice - ₹70</li>
+<li>Palak Rice - ₹70</li>
+<li>Mushroom Palav - ₹120</li>
+<li>Paneer Butter Masala - ₹180</li>
+<li>Mushroom Masala - ₹240</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Non Veg Menu</h2>
+<ul>
+<li>Chicken Donne Biryani - ₹800</li>
+<li>Hyderabadi Chicken Dum Biryani - ₹800</li>
+<li>Dindigul Chicken Biryani - ₹800</li>
+<li>Chicken Kebab - ₹500</li>
+<li>Pepper Chicken - ₹470</li>
+<li>Lemon Chicken - ₹470</li>
+<li>Chilli Chicken - ₹470</li>
+<li>Chicken Liver Fry - ₹450</li>
+</ul>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Book Your Order</h2>
+
+<input
+id="name"
+type="text"
+placeholder="Customer Name">
+
+<input
+id="phone"
+type="tel"
+placeholder="Mobile Number">
+
+<select id="item">
+
+<option value="50">
+Lemon Rice - ₹50
+</option>
+
+<option value="60">
+Puliyogare - ₹60
+</option>
+
+<option value="70">
+Palak Rice - ₹70
+</option>
+
+<option value="800">
+Chicken Donne Biryani - ₹800
+</option>
+
+<option value="800">
+Hyderabadi Chicken Dum Biryani - ₹800
+</option>
+
+<option value="500">
+Chicken Kebab - ₹500
+</option>
+
+<option value="470">
+Pepper Chicken - ₹470
+</option>
+
+<option value="470">
+Lemon Chicken - ₹470
+</option>
+
+<option value="470">
+Chilli Chicken - ₹470
+</option>
+
+<option value="450">
+Chicken Liver Fry - ₹450
+</option>
+
+</select>
+
+<input
+id="qty"
+type="number"
+value="1"
+min="1">
+
+<textarea
+id="address"
+placeholder="Delivery Address"></textarea>
+
+<div class="total">
+Total Amount ₹
+<span id="amount">50</span>
+</div>
+
+<div class="upi-box">
+<h3>UPI Payment</h3>
+
+<p><b>UPI ID:</b> poojasp31@okicici</p>
+
+<p><b>Owner:</b> Pooja SP</p>
+
+<p>
+After payment,
+click Confirm Booking.
+</p>
+</div>
+
+<br>
+
+<button
+id="submitBtn"
+onclick="submitOrder()">
+Confirm Booking
+</button>
+
+</div>
+
+<div class="social">
+
+<a
+href="https://wa.me/919535921578"
+target="_blank">
+WhatsApp
+</a>
+
+<a
+href="https://www.instagram.com/sai_dwarakamai_cloud_kithen"
+target="_blank">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>📞 Call : 8105182490</p>
+
+<p>💬 WhatsApp : 9535921578</p>
+
+<p>💳 UPI : poojasp31@okicici</p>
+
+<p>📍 Shidlaghatta</p>
+
+<p>Food Made With Love ❤️</p>
+
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/919535921578"
+target="_blank">
+💬
+</a>
+
+<script>
+
+const APPS_SCRIPT_URL =
+"https://script.google.com/macros/s/AKfycbw7wiZVjooi9pB_ixwsG592VGEYNg6oY7NO0fUB6QxC/dev";
+
+const item =
+document.getElementById("item");
+
+const qty =
+document.getElementById("qty");
+
+const amount =
+document.getElementById("amount");
+
+function calculate(){
+
+amount.textContent =
+Number(item.value)
+*
+Number(qty.value || 1);
+
+}
+
+item.addEventListener(
+"change",
+calculate
+);
+
+qty.addEventListener(
+"input",
+calculate
+);
+
+calculate();
+
+async function submitOrder(){
+
+const name =
+document.getElementById("name")
+.value.trim();
+
+const phone =
+document.getElementById("phone")
+.value.trim();
+
+const address =
+document.getElementById("address")
+.value.trim();
+
+if(!name){
+alert("Enter Name");
+return;
+}
+
+if(!phone){
+alert("Enter Phone Number");
+return;
+}
+
+if(!address){
+alert("Enter Address");
+return;
+}
+
+const selectedItem =
+item.options[item.selectedIndex]
+.text;
+
+const quantity =
+Number(qty.value);
+
+const totalAmount =
+Number(amount.textContent);
+
+const order={
+name,
+phone,
+item:selectedItem,
+qty:quantity,
+amount:totalAmount,
+address
+};
+
+try{
+
+const response =
+await fetch(
+APPS_SCRIPT_URL,
+{
+method:"POST",
+headers:{
+"Content-Type":
+"application/json"
+},
+body:
+JSON.stringify(order)
+}
+);
+
+const result =
+await response.json();
+
+if(result.success){
+
+const message =
+
+`🙏 Om Sai Ram
+
+New Order
+
+Name: ${name}
+
+Phone: ${phone}
+
+Item: ${selectedItem}
+
+Qty: ${quantity}
+
+Amount: ₹${totalAmount}
+
+Address:
+${address}
+
+UPI:
+poojasp31@okicici`;
+
+const whatsappURL =
+
+"https://wa.me/919535921578?text="
++
+encodeURIComponent(message);
+
+alert(
+"Order Saved Successfully!"
+);
+
+window.open(
+whatsappURL,
+"_blank"
+);
+
+}else{
+
+alert(
+"Unable to save order"
+);
+
+}
+
+}catch(error){
+
+console.error(error);
+
+alert(
+"Server Error"
+);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
